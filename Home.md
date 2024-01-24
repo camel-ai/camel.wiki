@@ -4,17 +4,17 @@
 - [Quick-start: Creating Your First Agent]()
 - [Quick-start: Creating Your First Agent Society]()
 
-## Dive into Our Agents
+## Dive into Our Agents [WIP]
 - [Chat Agents]()
 - [Critic Agents]()
 - [Embodied Agents]()
 - [Task Agents]()
 
-## Tutorials, Cookbooks, and Blogs
+## Tutorials, Cookbooks, and Blogs [WIP]
 - [RAG Cookbook]()
 - [How-To: Generate Synthetic Datasets with CAMEL]()
 
-## Module Guides
+## Module Guides [WIP]
 - [Agents]()
 - [Societies]()
 - [Prompts]()
