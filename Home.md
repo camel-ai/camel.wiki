@@ -1,6 +1,6 @@
 ## Get Started
 - [Philosophy and Roadmap]()
-- [Installation and Setup]()
+- [Installation and Setup](https://github.com/camel-ai/camel/wiki/Installation-and-Setup)
 - [Quick-start: Creating Your First Agent]()
 - [Quick-start: Creating Your First Agent Society]()
 
