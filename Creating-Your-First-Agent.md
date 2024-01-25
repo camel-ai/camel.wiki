@@ -11,7 +11,7 @@ In our current implementation, we consider agents with the following key feature
 - **Memory**: in-context memory and external memory which allows the agent to infer and learn in a more grounded approach.
 - **Tools**: a set of functions that our agents can utilize to interact with the external world; essentially this gives embodiments to our agents.
 - **Communication**: our framework allows flexible and scalable communication between agents. This is fundamental for the critical research question.
-- **Reasoning**: we equip our agents with different searching and reward (critic) learning abilities, allowing them to optimize task completion in a more guided approach.
+- **Reasoning**: we will equip agents with different planning and reward (critic) learning abilities, allowing them to optimize task completion in a more guided approach.
 
 
 
