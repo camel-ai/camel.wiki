@@ -6,9 +6,9 @@
 - [Contributing Guidelines](https://github.com/camel-ai/camel/wiki/Contributing-Guidlines)
 
 ## Dive into Our Agents [WIP]
+- [Embodied Agents](https://github.com/camel-ai/camel/wiki/Embodied-Agents) 
 - [Chat Agents]() [WIP]
 - [Critic Agents]() [WIP]
-- [Embodied Agents]() [WIP]
 - [Task Agents]() [WIP]
 
 ## Tutorials and Cookbooks [WIP]
