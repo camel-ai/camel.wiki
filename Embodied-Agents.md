@@ -55,7 +55,7 @@ usr_msg = bm.make_user_message(
              'the dot product of [8, 9] and [5, 4], '
              'and print the result. '
              '3. then write a script to search for '
-             'the weather at beijing with wttr.in/london.'))
+             'the weather at london with wttr.in/london.'))
 ```
 And feed that into your agents:
 ```python
