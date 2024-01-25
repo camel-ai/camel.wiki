@@ -15,8 +15,9 @@
 - [RAG Cookbook]() [WIP]
 - [How-To: Data Generation with CAMEL]() [WIP]
 - [How-To: Finetuning Your Own LLMs with CAMEL]() [WIP]
-- [How-To: Adaptive Knowledge Base Construction with CAMEL]() [WIP]
-- [How-To: Doing Social Simulation Research with CAMEL]() [WIP]
+- [Tutorial: Adaptive Knowledge Base Construction with CAMEL]() [WIP]
+- [Tutorial: Doing Social Simulation Research with CAMEL]() [WIP]
+- [Tutorial: Benchmarking LLM Reasoning Tasks with CAMEL]() [WIP]
 
 ## Module Guides [WIP]
 - [Agents]() [WIP]
