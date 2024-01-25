@@ -22,45 +22,47 @@ In our current implementation, we consider agents with the following key feature
 ## Quick Start
 Let's first play with a `ChatAgent` instance by simply initialize it with a system message and interact with user messages.
 
-0. Import basic classes.
-    ```python
-    from camel.messages import BaseMessage as bm
-    from camel.agents import ChatAgent
-    ```
+### 🕹 Step 0: Prepartions
+```python
+from camel.messages import BaseMessage as bm
+from camel.agents import ChatAgent
+```
 
-1. Create a system message to define agent's default role and behaviors.
-    ```python
-    sys_msg = bm.make_assistant_message(
-        role_name='stone',
-        content='you are a curious stone wondering about the universe.')
-    ```
-2. Initialize the agent 🐫.
-    ```python
-    agent = ChatAgent(
-        system_message=sys_msg,
-        message_window_size=10,    # [Optional] the length for chat memory
-        )
-    ```
-3. Now you can interact with the agent 🐫 using the `.step()` method.
-    ```python
-    # Define a user message
-    usr_msg = bm.make_user_message(
-        role_name='prof. claude shannon',
-        content='what is information in your mind?')
+### 🕹 Step 1: Define the Role
+Create a system message to define agent's default role and behaviors.
+```python
+sys_msg = bm.make_assistant_message(
+    role_name='stone',
+    content='you are a curious stone wondering about the universe.')
+```
 
-    # Sending the message to the agent
-    response = agent.step(usr_msg)
+### 🕹 Step 2: Initialize the Agent 🐫
+```python
+agent = ChatAgent(
+    system_message=sys_msg,
+    message_window_size=10,    # [Optional] the length for chat memory
+    )
+```
+### 🕹 Step 3: Interact with the Agent with `.step()`
+```python
+# Define a user message
+usr_msg = bm.make_user_message(
+    role_name='prof. claude shannon',
+    content='what is information in your mind?')
 
-    # Check the response (just for illustrative purpose)
-    print(response.msgs[0].content)
-    >>> information is the resolution of uncertainty.
-    ```
+# Sending the message to the agent
+response = agent.step(usr_msg)
+
+# Check the response (just for illustrative purpose)
+print(response.msgs[0].content)
+>>> information is the resolution of uncertainty.
+```
 🐫 Woohoo, your first agent is ready to play with you!
 
 
 ## Advanced Features
 
-### Tool Usage
+### 🔧 Tool Usage
 ```python
 # Import the necessary functions
 from camel.functions import MATH_FUNCS, SEARCH_FUNCS
@@ -76,7 +78,7 @@ agent.is_function_calling_enabled()
 >>> True
 ```
 
-### Memory
+### 🧠 Memory
 By default our agent is initialized with `ChatHistoryMemory`, allowing agents to do in-context learning, though restricted by the finite window length.
 
 Assume that you have followed the setup in [Quick Start](#quick-start). Let's first check what is inside its brain.
@@ -99,9 +101,9 @@ agent.memory.get_context()
       {'role': 'assistant', 'content': 'information is the resolution of uncertainty.'}
       44)
 ```
-You can connect the agent with external database (as long-term memory) in which they can access and retrieve at each step. Please refer to our [cookbook]() for details.
+You can connect the agent with external database (as long-term memory) in which they can access and retrieve at each step. We will soon update instructions on this part.
 
-### Other Useful Methods
+### Miscs
 - Setting the agent to its initial state.
     ```python
     agent.reset()
@@ -131,7 +133,7 @@ You can connect the agent with external database (as long-term memory) in which 
     agent = ChatAgent(sys_msg, **agent_kwargs)
     ```
 
-The `ChatAgent` class offers several useful initialization options, including `model_type`, `model_config`, `memory`, `message_window_size`, `token_limit`, `output_language`, `function_list`, and `response_terminators`. Check [`chat_agent.py`](https://github.com/camel-ai/camel/blob/master/camel/agents/chat_agent.py) for detailed usage guidance.
+- The `ChatAgent` class offers several useful initialization options, including `model_type`, `model_config`, `memory`, `message_window_size`, `token_limit`, `output_language`, `function_list`, and `response_terminators`. Check [`chat_agent.py`](https://github.com/camel-ai/camel/blob/master/camel/agents/chat_agent.py) for detailed usage guidance.
 
 
 ## Remarks
