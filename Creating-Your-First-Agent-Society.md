@@ -12,7 +12,7 @@ In this section, we will take a spite of the task-oriented `RolyPlaying()` class
 
 ## Quick Start
 
-### Step 0: Preparations
+### 🕹 Step 0: Preparations
 ```python
 # Import necessary classes
 from camel.societies import RolePlaying
@@ -22,7 +22,7 @@ from camel.types import TaskType, ModelType
 model_type = ModelType.GPT_3_5_TURBO
 ```
 
-### Step 1: Configure the Role-Playing Session
+### 🕹 Step 1: Configure the Role-Playing Session
 #### Set the `Task` Arguments
 ```python
 task_kwargs = {
@@ -50,7 +50,7 @@ assistant_role_kwargs = {
 }
 ```
 
-### Step 2: Kickstart Your Society
+### 🕹 Step 2: Kickstart Your Society
 Putting them altogether – your role-playing session is ready to go!
 ```python
 society = RolePlaying(
@@ -60,7 +60,7 @@ society = RolePlaying(
 )
 ```
 
-### Step 3: Solving Tasks with Your Society
+### 🕹 Step 3: Solving Tasks with Your Society
 Hold your bytes. Prior to our travel, let's define a small helper function.
 ```python
 def is_terminated(response):
@@ -108,7 +108,7 @@ Now let's set our code in motion:
 ```python
 run(society)
 ```
-There you have it!
+There you have your two lovely agents working collaboratively together to fulfill your requests. : )
 ```markdown
 >>> [AI User] Instruction: Provide the theoretical framework for creating a stable wormhole or manipulating spacetime for controlled travel to a specific historical era in the past.
 >>> [AI Assistant] Solution: To create a theoretical framework for stable wormhole creation or spacetime manipulation for controlled time travel, we can start by considering the principles of general relativity and quantum mechanics.
