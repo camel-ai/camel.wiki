@@ -18,6 +18,7 @@
 - [Tutorial: Adaptive Knowledge Base Construction with CAMEL]() [WIP]
 - [Tutorial: Doing Social Simulation Research with CAMEL]() [WIP]
 - [Tutorial: Benchmarking LLM Reasoning Tasks with CAMEL]() [WIP]
+- [Tutorial: Playing Atari Games with CAMEL]() [WIP]
 
 ## Module Guides [WIP]
 - [Agents]() [WIP]
