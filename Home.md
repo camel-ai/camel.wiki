@@ -2,7 +2,7 @@
 - [Philosophy and Roadmap]()
 - [Installation and Setup](https://github.com/camel-ai/camel/wiki/Installation-and-Setup)
 - [Quick-start: Creating Your First Agent](https://github.com/camel-ai/camel/wiki/Creating-Your-First-Agent)
-- [Quick-start: Creating Your First Agent Society]()
+- [Quick-start: Creating Your First Agent Society](https://github.com/camel-ai/camel/wiki/Creating-Your-First-Agent-Society)
 
 ## Dive into Our Agents [WIP]
 - [Chat Agents]()
