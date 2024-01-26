@@ -6,8 +6,8 @@
 - [Contributing Guidelines](https://github.com/camel-ai/camel/wiki/Contributing-Guidlines)
 
 ## Dive into Our Agents [WIP]
+- [🐤 Chat Agents](https://github.com/camel-ai/camel/wiki/Creating-Your-First-Agent)
 - [🐱 Embodied Agents](https://github.com/camel-ai/camel/wiki/Embodied-Agents) 
-- [🐤 Chat Agents]() [WIP]
 - [🐸 Critic Agents]() [WIP]
 - [🐢 Task Agents]() [WIP]
 
