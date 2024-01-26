@@ -8,8 +8,9 @@
 ## Dive into Our Agents [WIP]
 - [🐫 Chat Agents](https://github.com/camel-ai/camel/wiki/Creating-Your-First-Agent)
 - [🐱 Embodied Agents](https://github.com/camel-ai/camel/wiki/Embodied-Agents) 
-- [🐸 Critic Agents]() [WIP]
+- [🐸 Critic Agents and Tree Search with Critic]() [WIP]
 - [🐢 Task Agents]() [WIP]
+- [🦑 Role Assignment Agents]() [WIP]
 
 ## Tutorials and Cookbooks [WIP]
 - [RAG Cookbook]() [WIP]
