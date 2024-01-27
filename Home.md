@@ -13,8 +13,7 @@
 - [🦑 Role Assignment Agents]() [WIP]
 
 ## Tutorials and Cookbooks [WIP]
-- [How-To: Data Generation with CAMEL]() [WIP]
-- [How-To: Finetuning Your Own LLMs with CAMEL]() [WIP]
+- [How-To: Boost LLM Training with the CAMEL Approach to Data Synthesis]() [WIP]
 - [How-To: Using Our Preference Agents for Scalable RLAIF Research]() [WIP]
 - [RAG Cookbook]() [WIP]
 - [Tutorial: Adaptive Knowledge Base Construction with CAMEL]() [WIP]
