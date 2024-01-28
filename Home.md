@@ -24,10 +24,11 @@
 ## Module Guides [WIP]
 - [Agents]() [WIP]
 - [Societies]() [WIP]
+- [Storages](https://github.com/camel-ai/camel/wiki/Storages)
 - [Prompts]() [WIP]
 - [Messages]() [WIP]
 - [Memories]() [WIP]
-- [Embeddings]() [WIP]
+- [Embeddings](https://github.com/camel-ai/camel/wiki/Embeddings)
 - [Retrievers]() [WIP]
 - [Tools]() [WIP]
 - [Models]() [WIP]
