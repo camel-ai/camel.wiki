@@ -23,18 +23,19 @@ Suppose we have an image of a cat. An image embedding model would analyze the vi
 
 ## 2. Types 🔠
 
-`OpenAIEmbedding`
+### 2.1 `OpenAIEmbedding`
+
 Utilizes OpenAI's models for generating text embeddings.
 Requires OpenAI API Key.
 
-`SentenceTransformerEncoder`
+### 2.2 `SentenceTransformerEncoder`
 Utilizes open-source models from the Sentence Transformers library for generating text embeddings.
 
 
 ## 3. Get Started 🚀
 To use the embedding functionalities, you need to import the necessary classes. There are two embedding classes available: `OpenAIEmbedding` and `SentenceTransformerEncoder`. 
 
-### Using `OpenAIEmbedding`
+### 3.1 Using `OpenAIEmbedding`
 ```python
 from camel.embeddings import OpenAIEmbedding
 from camel.types import EmbeddingModelType
@@ -46,7 +47,7 @@ openai_embedding = OpenAIEmbedding(model_type=EmbeddingModelType.ADA_2)
 embeddings = openai_embedding.embed_list(["Hello, world!", "Another example"])
 ```
 
-### Using `SentenceTransformerEncoder`
+### 3.2 Using `SentenceTransformerEncoder`
 ```python
 from camel.embeddings import SentenceTransformerEncoder
 

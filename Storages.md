@@ -54,7 +54,7 @@ The Storage Module is a comprehensive framework designed for handling various ty
 
 To get started with the storage module you've provided, you'll need to understand the basic usage of the key classes and their methods. The module includes an abstract base class `BaseKeyValueStorage` and its concrete implementations `InMemoryKeyValueStorage` and `JsonStorage`, as well as a vector storage system through `BaseVectorStorage` and its implementation `QdrantStorage`.
 
-### Using `InMemoryKeyValueStorage`
+### 3.1 Using `InMemoryKeyValueStorage`
 
 ```python
 from camel.storages.key_value_storages import InMemoryKeyValueStorage
@@ -74,7 +74,7 @@ print(records)
 memory_storage.clear()
 ```
 
-### Using `JsonStorage`
+### 3.2 Using `JsonStorage`
 
 ```python
 from camel.storages.key_value_storages import JsonStorage
@@ -95,7 +95,7 @@ print(records)
 json_storage.clear()
 ```
 
-### Using `QdrantStorage`
+### 3.3 Using `QdrantStorage`
 
 ```python
 from camel.storages import QdrantStorage, VectorDBQuery, VectorRecord

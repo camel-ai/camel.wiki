@@ -7,13 +7,15 @@ CAMEL introduced two IO modules, **Base IO** and **Unstructured IO** which are d
 
 ## 2. Types 🔠
 
-`Base IO`module is focused on fundamental input/output operations related to files. It includes functionalities for representing, reading, and processing different file formats. 
+### 2.1 Base IO
+Base IO module is focused on fundamental input/output operations related to files. It includes functionalities for representing, reading, and processing different file formats. 
 
-`Unstructured IO` module deals with the handling, parsing, and processing of unstructured data. It provides tools for parsing files or URLs, cleaning data, extracting specific information, staging elements for different platforms, and chunking elements. The core of this module lies in its advanced ETL capabilities to manipulate unstructured data to make it usable for various applications like Retrieval-Augmented Generation(RAG).
+### 2.2 Unstructured IO
+Unstructured IO module deals with the handling, parsing, and processing of unstructured data. It provides tools for parsing files or URLs, cleaning data, extracting specific information, staging elements for different platforms, and chunking elements. The core of this module lies in its advanced ETL capabilities to manipulate unstructured data to make it usable for various applications like Retrieval-Augmented Generation(RAG).
 
 ## 3. Get Started 🚀
 
-### Using `Base IO`
+### 3.1 Using `Base IO`
 
 To get started with the `Base IO` module, you'll need to understand how to work with the File class and its subclasses. This module is designed to read files of various formats, extract their contents, and represent them as File objects, each tailored to handle a specific file type.
 
@@ -33,7 +35,7 @@ file_obj = read_file(file_content)
 print(file_obj.docs[0]["page_content"])
 ```
 
-### Using `Unstructured IO`
+### 3.2 Using `Unstructured IO`
 
 To get started with the `Unstructured IO` module, you first need to import the module and initialize an instance of it. Once initialized, you can utilize this module to handle a variety of functionalities such as parsing, cleaning, extracting data, and integrating with cloud services like AWS S3 and Azure. Here's a basic guide to help you begin:
 
