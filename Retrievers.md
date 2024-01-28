@@ -34,7 +34,7 @@ Here's a brief overview of how it works:
 
 ## 3. Get Started 🚀
 
-### 3.1 Run Customize Retrieval
+### 3.1 Using Customize Retrieval
 
 To get started, you need to initialize the RetrievalModule with an optional embedding model. If you don't provide an embedding model, it will use the default `OpenAIEmbedding`. Here's how to do it:
 ```python
@@ -79,7 +79,7 @@ print(results)
 >>>  {'similarity score': '0.8321616118446469', 'content path': 'local_data/camel paper.pdf', 'metadata': {'filetype': 'application/pdf', 'languages': ['eng'], 'last_modified': '2024-01-14T22:55:19', 'page_number': 45}, 'text': 'CAMEL Data and Code License The intended purpose and licensing of CAMEL is solely for research use. The source code is licensed under Apache 2.0. The datasets are licensed under CC BY NC 4.0, which permits only non-commercial usage. It is advised that any models trained using the dataset should not be utilized for anything other than research purposes.\n\n45'}
 ```
 
-### 3.2 Run Customize Retrieval
+### 3.2 Using Default Retrieval
 
 To simplify the retrieval process further, you can use the run_default_retrieval method. This method handles both embedding and storing data and executing queries. It's particularly useful when dealing with multiple content input paths.
 ```python
