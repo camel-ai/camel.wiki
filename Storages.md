@@ -1,0 +1,116 @@
+## Storages
+
+
+## 1. Concept 🤔
+The Storage Module is a comprehensive framework designed for handling various types of data storage mechanisms. It encapsulates the functionality for storing, retrieving, and managing data in different storage formats. The module is composed of abstract base classes and concrete implementations, catering to both key-value storage and vector storage systems.
+
+## 2. Types 🔠
+
+### 2.1 Key Value Storages
+`BaseKeyValueStorage`:
+
+- Purpose: Serves as the foundational abstract class for creating various key-value storage systems.
+- Functionality: Standardizes operations like saving, loading, and clearing data records. It primarily interfaces through Python dictionaries.
+- Use Cases: Applicable for JSON file storage, NoSQL databases (like MongoDB and Redis), and in-memory Python dictionaries.
+
+`InMemoryKeyValueStorage`:
+
+- Description: A concrete implementation of `BaseKeyValueStorage`, utilizing in-memory lists.
+- Feature: Ideal for temporary storage as data is volatile and lost when the program terminates.
+- Functionality: Implements methods for saving, loading, and clearing records in memory.
+
+`JsonStorage`:
+
+- Description: Another concrete implementation of `BaseKeyValueStorage`, focusing on JSON file storage.
+- Feature: Ensures persistent storage of records in a human-readable format. Supports customization through a custom JSON encoder for specific enumerated types.
+- Functionality: Includes methods for saving data in JSON format, loading, and clearing data.
+
+### 2.2 VectorDB Storages
+
+`BaseVectorStorage`:
+
+- Purpose: An abstract base class designed for vector storage systems.
+- Functionality: Outlines methods for adding, deleting, querying, and clearing vector records. Also provides status information of the vector database.
+- Use Cases: Designed to be extended for specific vector storage implementations.
+
+`QdrantStorage`:
+
+- Description: A concrete implementation of `BaseVectorStorage`, tailored for interacting with Qdrant, a vector search engine.
+- Features: Supports various operations like adding, deleting vectors, querying similar vectors, and maintaining the status of the vector database.
+- Functionality: Offers flexibility in specifying vector dimensions, collection names, distance metrics, and more.
+
+
+## 3. Get Started 🚀
+
+To get started with the storage module you've provided, you'll need to understand the basic usage of the key classes and their methods. The module includes an abstract base class `BaseKeyValueStorage` and its concrete implementations `InMemoryKeyValueStorage` and `JsonStorage`, as well as a vector storage system through `BaseVectorStorage` and its implementation `QdrantStorage`.
+
+### Using `InMemoryKeyValueStorage`
+
+```python
+from camel.storages.key_value_storages import InMemoryKeyValueStorage
+
+# Create an instance of InMemoryKeyValueStorage
+memory_storage = InMemoryKeyValueStorage()
+
+# Save records
+memory_storage.save([{'key1': 'value1'}, {'key2': 'value2'}])
+
+# Load records
+records = memory_storage.load()
+print(records)
+>>> [{'key1': 'value1'}, {'key2': 'value2'}]
+
+# Clear all records
+memory_storage.clear()
+```
+
+### Using `JsonStorage`
+
+```python
+from camel.storages.key_value_storages import JsonStorage
+from pathlib import Path
+
+# Create an instance of JsonStorage with a specific file path
+json_storage = JsonStorage(Path("my_data.json"))
+
+# Save records
+json_storage.save([{'key1': 'value1'}, {'key2': 'value2'}])
+
+# Load records
+records = json_storage.load()
+print(records) 
+>>>  [{'key1': 'value1'}, {'key2': 'value2'}]
+
+# Clear all records
+json_storage.clear()
+```
+
+### Using `QdrantStorage`
+
+```python
+from camel.storages import QdrantStorage, VectorDBQuery, VectorRecord
+
+# Create an instance of QdrantStorage with dimension = 4
+qdrant_storage = QdrantStorage(vector_dim=4, collection_name="my_collection")
+
+# Add two vector records
+qdrant_storage.add([VectorRecord(
+            vector=[-0.1, 0.1, -0.1, 0.1],
+            payload={'key1': 'value1'},
+        ),
+        VectorRecord(
+            vector=[-0.1, 0.1, 0.1, 0.1],
+            payload={'key2': 'value2'},
+        ),])
+
+# Query similar vectors
+query_results = qdrant_storage.query(VectorDBQuery(query_vector=[0.1, 0.2, 0.1, 0.1], top_k=1))
+for result in query_results:
+    print(result.record.payload, result.similarity)
+
+>>> {'key2': 'value2'} 0.5669467095138407
+
+# Clear all vectors
+qdrant_storage.clear()
+```
+
