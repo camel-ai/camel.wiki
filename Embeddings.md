@@ -10,6 +10,7 @@ Text embeddings convert textual data into numerical vectors. Each vector represe
 Consider two sentences:
 
 - "A young boy is playing soccer in a park."
+
 - "A child is kicking a football on a playground."
 
 Text embedding models would transform these sentences into two high-dimensional vector (*e.g.*, 1536 dimension if using `text-embedding-ada-002`). Despite different wordings, the vectors will be similar, capturing the shared concept of a child playing a ball game outdoors. This transformation into vectors allows machines to understand and compare the semantic similarities between the context.

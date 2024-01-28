@@ -10,19 +10,25 @@ The Storage Module is a comprehensive framework designed for handling various ty
 `BaseKeyValueStorage`:
 
 - Purpose: Serves as the foundational abstract class for creating various key-value storage systems.
+
 - Functionality: Standardizes operations like saving, loading, and clearing data records. It primarily interfaces through Python dictionaries.
+
 - Use Cases: Applicable for JSON file storage, NoSQL databases (like MongoDB and Redis), and in-memory Python dictionaries.
 
 `InMemoryKeyValueStorage`:
 
 - Description: A concrete implementation of `BaseKeyValueStorage`, utilizing in-memory lists.
+
 - Feature: Ideal for temporary storage as data is volatile and lost when the program terminates.
+
 - Functionality: Implements methods for saving, loading, and clearing records in memory.
 
 `JsonStorage`:
 
 - Description: Another concrete implementation of `BaseKeyValueStorage`, focusing on JSON file storage.
+
 - Feature: Ensures persistent storage of records in a human-readable format. Supports customization through a custom JSON encoder for specific enumerated types.
+
 - Functionality: Includes methods for saving data in JSON format, loading, and clearing data.
 
 ### 2.2 VectorDB Storages
@@ -30,13 +36,17 @@ The Storage Module is a comprehensive framework designed for handling various ty
 `BaseVectorStorage`:
 
 - Purpose: An abstract base class designed for vector storage systems.
+
 - Functionality: Outlines methods for adding, deleting, querying, and clearing vector records. Also provides status information of the vector database.
+
 - Use Cases: Designed to be extended for specific vector storage implementations.
 
 `QdrantStorage`:
 
 - Description: A concrete implementation of `BaseVectorStorage`, tailored for interacting with Qdrant, a vector search engine.
+
 - Features: Supports various operations like adding, deleting vectors, querying similar vectors, and maintaining the status of the vector database.
+
 - Functionality: Offers flexibility in specifying vector dimensions, collection names, distance metrics, and more.
 
 

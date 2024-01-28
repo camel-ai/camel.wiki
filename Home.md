@@ -30,7 +30,7 @@
 - [Memories]() [WIP]
 - [Embeddings](https://github.com/camel-ai/camel/wiki/Embeddings)
 - [Loaders](https://github.com/camel-ai/camel/wiki/Loaders)
-- [Retrievers]() [WIP]
+- [Retrievers](https://github.com/camel-ai/camel/wiki/Retrievers)
 - [Tools]() [WIP]
 - [Models]() [WIP]
 - [Responses]() [WIP]
