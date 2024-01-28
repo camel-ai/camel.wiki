@@ -1,8 +1,5 @@
-## Loaders
-
-
 ## 1. Concept 🤔
-CAMEL introduced two IO modules, **Base IO** and **Unstructured IO** which are designed for handling various file types and unstructured data processing. 
+CAMEL introduced two IO modules, `Base IO` and `Unstructured IO` which are designed for handling various file types and unstructured data processing. 
 
 
 ## 2. Types 🔠
