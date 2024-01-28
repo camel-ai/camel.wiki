@@ -34,7 +34,7 @@ Here's a brief overview of how it works:
 
 ## 3. Get Started 🚀
 
-To get started, you need to initialize the RetrievalModule with an optional embedding model. If you don't provide an embedding model, it will use the default OpenAIEmbedding. Here's how to do it:
+To get started, you need to initialize the RetrievalModule with an optional embedding model. If you don't provide an embedding model, it will use the default `OpenAIEmbedding`. Here's how to do it:
 ```python
 from camel.embeddings import OpenAIEmbedding
 from camel.retrievers.retrieval_module import RetrievalModule
@@ -43,7 +43,7 @@ from camel.retrievers.retrieval_module import RetrievalModule
 rm = RetrievalModule(embedding_model=OpenAIEmbedding())
 ```
 
-**Embed and Store Data**
+**Embed and Store Data:**
 
 Before you can retrieve information, you need to prepare your data and store it in vector storage. The embed_and_store_chunks method takes care of this for you. It processes content from a file or URL, divides it into chunks, and stores their embeddings in the specified vector storage.
 ```python
@@ -63,7 +63,7 @@ vector_storage = QdrantStorage(
 rm.embed_and_store_chunks(content_input_path, vector_storage)
 ```
 
-**Execute a Query**
+**Execute a Query:**
 
 Now that your data is stored, you can execute a query to retrieve information based on a search string. The query_and_compile_results method executes the query and compiles the retrieved results into a string.
 ```python
@@ -77,7 +77,7 @@ print(results)
 >>>  {'similarity score': '0.8321616118446469', 'content path': 'local_data/camel paper.pdf', 'metadata': {'filetype': 'application/pdf', 'languages': ['eng'], 'last_modified': '2024-01-14T22:55:19', 'page_number': 45}, 'text': 'CAMEL Data and Code License The intended purpose and licensing of CAMEL is solely for research use. The source code is licensed under Apache 2.0. The datasets are licensed under CC BY NC 4.0, which permits only non-commercial usage. It is advised that any models trained using the dataset should not be utilized for anything other than research purposes.\n\n45'}
 ```
 
-**Run Default Retrieval**
+**Run Default Retrieval:**
 
 To simplify the retrieval process further, you can use the run_default_retrieval method. This method handles both embedding and storing data and executing queries. It's particularly useful when dealing with multiple content input paths.
 ```python
