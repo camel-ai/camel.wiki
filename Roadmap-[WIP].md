@@ -14,16 +14,15 @@ CAMEL emerges as the earliest [LLM-based multi-agent framework](https://arxiv.or
 
 - **Multi-Agent Interaction**
 
+- **Multi-Modality**
+
 - **Memory**
 
 - **Reasoning**
 
-- **Multi-Modality**
-
-
 
 ## Open-Ended Research
-- **LM Training with Synthetic Dataset**
+- **LM Training with Synthetic Datasets**
 
 - **Alignment and Misalignment**
 
@@ -33,8 +32,7 @@ CAMEL emerges as the earliest [LLM-based multi-agent framework](https://arxiv.or
 
 - **Efficient LLM Inference**
 
-- **Understanding and Controlling Agent Behaviros**
-
+- **Understanding and Controlling Agent Behaviors**
 
 
 
