@@ -5,7 +5,7 @@
 We design **practical** artificial general intelligence.
 
 ## Our Existing Multi-Agent Framework
-CAMEL emerges as the earliest [LLM-based multi-agent framework](https://arxiv.org/pdf/2303.17760.pdf) with role playing and tree search, and is now a generic framework to build and use LLM-based agents for real-world task solving.
+CAMEL emerges as the earliest [LLM-based multi-agent framework](https://arxiv.org/pdf/2303.17760.pdf), and is now a generic framework to build and use LLM-based agents for real-world task solving. 
 
 ## Our Current Focus
 - **System**: 
@@ -26,6 +26,6 @@ We are always happy to work with friends to continuously move forward with our o
 **For Coding Enthusiasts**:  Whether you want to introduce new features, enhance the infrastructure, improve documentation, asking issues, add more examples, implement state-of-the-art research ideas, or fix bugs, we greatly appreciate your enthusiasm and efforts. **Every commit is nontrivial**. Get started by checking out our [Contributing Guidelines](https://github.com/camel-ai/camel/wiki/Contributing-Guidlines) on GitHub.
 
 
-**For Interested Humans**: Your thoughts as a human are invaluable. Connect with us on [Slack](https://join.slack.com/t/camel-kwr1314/shared_invite/zt-1vy8u9lbo-ZQmhIAyWSEfSwLCl2r2eKA) or [Discord](https://discord.gg/CNcNpquyDc) and talk anytime. : )
+**For Interested Humans**: Connect with us on [Slack](https://join.slack.com/t/camel-kwr1314/shared_invite/zt-1vy8u9lbo-ZQmhIAyWSEfSwLCl2r2eKA) or [Discord](https://discord.gg/CNcNpquyDc). 
 
 
