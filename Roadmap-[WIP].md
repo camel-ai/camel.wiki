@@ -8,32 +8,14 @@ We design **practical** artificial general intelligence.
 CAMEL emerges as the earliest [LLM-based multi-agent framework](https://arxiv.org/pdf/2303.17760.pdf) with role playing and tree search, and is now a generic framework to build and use LLM-based agents for real-world task solving.
 
 ## Our Current Focus
-- **Agent System Infrastructure**
-
-- **Embodiment**
-
-- **Multi-Agent Interaction**
-
-- **Multi-Modality**
-
-- **Memory**
-
-- **Reasoning**
-
-
-## Open-Ended Research
-- **LM Training with Synthetic Datasets**
-
-- **Alignment and Misalignment**
-
-- **Foundational Models**
-
-- **Agents for Social Good**
-
-- **Efficient LLM Inference**
-
-- **Understanding and Controlling Agent Behaviors**
-
+- **System**: 
+  - We are enhancing our agent system infrastructure to enhance seamless cooperation between multiple agents for practical task solving, and to improve the multi-modal memory and retrieval.
+- **Algorithm**: 
+  - We are developing a new reasoning framework that allows agents to effectively tackle complex problems via different hierarchies. We also focus on efficient training and inference for large foundational models.
+- **Model**: 
+  - We are interested in designing new foundational architectures for large models that are tailored for agents involved in sequential decision-making tasks. This initiative is about pushing the boundaries of current model capabilities to better accommodate complex agent operations.
+- **Data**: 
+  - We are implementing automated systems for collecting and annotating high-quality informative data, alongside generating synthetic data. These efforts are intended to enhance the generalization abilities of our models.
 
 
 ## Get Involved
