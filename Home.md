@@ -1,16 +1,16 @@
 ## Get Started
 - [Philosophy and Roadmap](https://github.com/camel-ai/camel/wiki/Roadmap-%5BWIP%5D)
 - [Installation and Setup](https://github.com/camel-ai/camel/wiki/Installation-and-Setup)
-- [🧍 Quick-start: Creating Your First Agent](https://github.com/camel-ai/camel/wiki/Creating-Your-First-Agent)
-- [👬 Quick-start: Creating Your First Agent Society](https://github.com/camel-ai/camel/wiki/Creating-Your-First-Agent-Society)
+- [Quick-start: Creating Your First Agent](https://github.com/camel-ai/camel/wiki/Creating-Your-First-Agent)
+- [Quick-start: Creating Your First Agent Society](https://github.com/camel-ai/camel/wiki/Creating-Your-First-Agent-Society)
 - [Contributing Guidelines](https://github.com/camel-ai/camel/wiki/Contributing-Guidlines)
 
 ## Dive into Our Agents [WIP]
-- [🐫 Chat Agents](https://github.com/camel-ai/camel/wiki/Creating-Your-First-Agent)
-- [🐱 Embodied Agents](https://github.com/camel-ai/camel/wiki/Embodied-Agents) 
-- [🐸 Critic Agents and Tree Search](https://github.com/camel-ai/camel/wiki/Critic-Agents-and-Tree-Search)
-- [🐢 Task Agents]() [WIP]
-- [🦑 Role Assignment Agents]() [WIP]
+- [Chat Agents](https://github.com/camel-ai/camel/wiki/Creating-Your-First-Agent)
+- [Embodied Agents](https://github.com/camel-ai/camel/wiki/Embodied-Agents) 
+- [Critic Agents and Tree Search](https://github.com/camel-ai/camel/wiki/Critic-Agents-and-Tree-Search)
+- [Task Agents]() [WIP]
+- [Role Assignment Agents]() [WIP]
 
 ## Tutorials and Cookbooks [WIP]
 - [How-To: Boost LLM Training with the CAMEL Approach to Data Synthesis]() [WIP]
