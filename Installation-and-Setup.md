@@ -19,32 +19,6 @@ Some features require extra dependencies:
     pip install 'camel-ai[all]'
     ```
 
-### [Option 2] Install from Source
-#### Install from Source with Poetry (Recommended)
-```bash
-# Make sure your python version is later than 3.9
-# You can use pyenv to manage multiple python verisons in your sytstem
-
-# Clone github repo
-git clone https://github.com/camel-ai/camel.git
-
-# Change directory into project directory
-cd camel
-
-# Activate camel virtual environment
-poetry shell
-
-# Install camel from source
-# It takes about 90 seconds to resolve dependencies
-poetry install
-
-# Or if you want to use all other extra packages
-poetry install -E all  # (Optional)
-
-# Exit the virtual environment
-exit
-```
-
 #### Install from Source with Conda and Pip
 ```bash
 # Create a conda virtual environment
