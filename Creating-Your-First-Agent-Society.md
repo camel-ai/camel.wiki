@@ -1,5 +1,8 @@
 ## Philosophical Bits
 
+[![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1HU4-sxNWFTs9JOegGbKOBcgHjDfj8FX5?usp=sharing)
+
+
 > *What magical trick makes us intelligent? The trick is that there is no trick. The power of intelligence stems from our vast diversity, not from any single, perfect principle.*
 >
 > -- Marvin Minsky, The Society of Mind, p. 308
@@ -12,7 +15,7 @@ In this section, we will take a spite of the task-oriented `RolyPlaying()` class
 
 ## Quick Start
 
-### 🕹 Step 0: Preparations
+### Step 0: Preparations
 ```python
 # Import necessary classes
 from camel.societies import RolePlaying
@@ -22,7 +25,7 @@ from camel.types import TaskType, ModelType
 model_type = ModelType.GPT_3_5_TURBO
 ```
 
-### 🕹 Step 1: Configure the Role-Playing Session
+### Step 1: Configure the Role-Playing Session
 #### Set the `Task` Arguments
 ```python
 task_kwargs = {
@@ -50,7 +53,7 @@ assistant_role_kwargs = {
 }
 ```
 
-### 🕹 Step 2: Kickstart Your Society
+### Step 2: Kickstart Your Society
 Putting them altogether – your role-playing session is ready to go!
 ```python
 society = RolePlaying(
@@ -60,7 +63,7 @@ society = RolePlaying(
 )
 ```
 
-### 🕹 Step 3: Solving Tasks with Your Society
+### Step 3: Solving Tasks with Your Society
 Hold your bytes. Prior to our travel, let's define a small helper function.
 ```python
 def is_terminated(response):
@@ -120,4 +123,4 @@ There you have your two lovely agents working collaboratively together to fulfil
 
 
 ## Remarks
-We hope you enjoy thie adventure with the two communicative agents. In the following chapters, we will discuss various types of agents, and how we can elicit complex task solving ability for large language models within our framework. Stay tuned 🦖🐆🐘🦒🦘🦕.
+We hope you enjoy thie adventure with the two communicative agents. In the following chapters, we will discuss various types of agents, and how we can elicit complex task solving ability for large language models within our framework. Stay tuned.
