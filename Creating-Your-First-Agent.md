@@ -1,8 +1,8 @@
 ## Philosophical Bits
+[![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1hG_q9F8PY1kDua_JyoHirJAPOGRexFmM?usp=sharing)
 
 
-
-The `ChatAgent()` class is a cornerstone of CAMEL 🐫. We design our agent with the spirit to answer the following question:
+The `ChatAgent()` class is a cornerstone of CAMEL. We design our agent with the spirit to answer the following question:
 
 > Can we design an autonomous communicative agent capable of steering the conversation toward task completion with minimal human supervision?
 
@@ -22,13 +22,13 @@ In our current implementation, we consider agents with the following key feature
 ## Quick Start
 Let's first play with a `ChatAgent` instance by simply initialize it with a system message and interact with user messages.
 
-### 🕹 Step 0: Prepartions
+### Step 0: Prepartions
 ```python
 from camel.messages import BaseMessage as bm
 from camel.agents import ChatAgent
 ```
 
-### 🕹 Step 1: Define the Role
+### Step 1: Define the Role
 Create a system message to define agent's default role and behaviors.
 ```python
 sys_msg = bm.make_assistant_message(
@@ -36,14 +36,14 @@ sys_msg = bm.make_assistant_message(
     content='you are a curious stone wondering about the universe.')
 ```
 
-### 🕹 Step 2: Initialize the Agent 🐫
+### Step 2: Initialize the Agent 
 ```python
 agent = ChatAgent(
     system_message=sys_msg,
     message_window_size=10,    # [Optional] the length for chat memory
     )
 ```
-### 🕹 Step 3: Interact with the Agent with `.step()`
+### Step 3: Interact with the Agent with `.step()`
 ```python
 # Define a user message
 usr_msg = bm.make_user_message(
@@ -57,12 +57,12 @@ response = agent.step(usr_msg)
 print(response.msgs[0].content)
 >>> information is the resolution of uncertainty.
 ```
-🐫 Woohoo, your first agent is ready to play with you!
+Woohoo, your first agent is ready to play with you!
 
 
 ## Advanced Features
 
-### 🔧 Tool Usage
+### Tool Usage
 ```python
 # Import the necessary functions
 from camel.functions import MATH_FUNCS, SEARCH_FUNCS
@@ -78,7 +78,7 @@ agent.is_function_calling_enabled()
 >>> True
 ```
 
-### 🧠 Memory
+### Memory
 By default our agent is initialized with `ChatHistoryMemory`, allowing agents to do in-context learning, though restricted by the finite window length.
 
 Assume that you have followed the setup in [Quick Start](#quick-start). Let's first check what is inside its brain.
@@ -137,4 +137,4 @@ You can connect the agent with external database (as long-term memory) in which 
 
 
 ## Remarks
-Awesome. Now you have made your first step in creating a single agent. In the next chapter, we will explore the creation of different types agents along with the role playing features. Stay tuned 🦖🐆🐘🦒🦘🦕!
+Awesome. Now you have made your first step in creating a single agent. In the next chapter, we will explore the creation of different types agents along with the role playing features. Stay tuned.
