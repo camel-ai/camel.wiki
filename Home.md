@@ -15,7 +15,7 @@
 ## Tutorials and Cookbooks [WIP]
 - [How-To: Boost LLM Training with the CAMEL Approach to Data Synthesis]() [WIP]
 - [How-To: Using Our Preference Agents for Scalable RLAIF Research]() [WIP]
-- [RAG Cookbook](https://github.com/camel-ai/camel/wiki/RAG-Coookbook)
+- [RAG Cookbook](https://github.com/camel-ai/camel/wiki/RAG-Cookbook)
 - [Tutorial: Adaptive Knowledge Base Construction with CAMEL]() [WIP]
 - [Tutorial: Doing Social Simulation Research with CAMEL]() [WIP]
 - [Tutorial: Benchmarking LLM Reasoning Tasks with CAMEL]() [WIP]
