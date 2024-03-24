@@ -41,13 +41,13 @@ The Storage Module is a comprehensive framework designed for handling various ty
 
 - Description: A concrete implementation of `BaseVectorStorage`, tailored for interacting with Milvus, a cloud-native vector search engine.
 
-Reference: `Milvus <https://milvus.io/docs/overview.md/>`_
+Reference: [Milvus](https://milvus.io/docs/overview.md/)
 
 `QdrantStorage`:
 
 - Description: A concrete implementation of `BaseVectorStorage`, tailored for interacting with Qdrant, a vector search engine.
 
-Reference: `Qdrant <https://qdrant.tech/>`_
+Reference: [Qdrant](https://qdrant.tech/)
 
 ## 3. Get Started 🚀
 
