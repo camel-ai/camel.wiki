@@ -58,7 +58,8 @@ options = [
 
 cleaned_text = uio.clean_text_data(text=example_dirty_text,clean_options=options)
 print(cleaned_text)
-
+```
+```markdown
 >>> Some dirty text with extra spaces and dashes.
 ```
 
@@ -71,7 +72,8 @@ extracted_text = uio.extract_data_from_text(text=example_email_text,
 extract_type="extract_email_address")
 
 print(extracted_text)
-
+```
+```markdown
 >>> ['example@email.com']
 ```
 
@@ -83,7 +85,8 @@ example_url = (
     "philadelphia-eagles-spt-intl/index.html")
 elements = uio.parse_file_or_url(example_url)
 print(("\n\n".join([str(el) for el in elements])))
-
+```
+```markdown
 >>> The Empire State Building was lit in green and white to celebrate the Philadelphia Eagles’ victory in the NFC Championship game on Sunday – a decision that’s sparked a bit of a backlash in the Big Apple.
 
 >>>  The Eagles advanced to the Super Bowl for the first time since 2018 after defeating the San Francisco 49ers 31-7, and the Empire State Building later tweeted how it was marking the occasion.
@@ -100,7 +103,8 @@ chunks = uio.chunk_elements(elements=elements,chunk_type="chunk_by_title")
 for chunk in chunks:
     print(chunk)
     print("\n" + "-" * 80)
-
+```
+```markdown
 >>> The Empire State Building was lit in green and white to celebrate the Philadelphia Eagles’ victory in the NFC Championship game on Sunday – a decision that’s sparked a bit of a backlash in the Big Apple.
 
 >>>  The Eagles advanced to the Super Bowl for the first time since 2018 after defeating the San Francisco 49ers 31-7, and the Empire State Building later tweeted how it was marking the occasion.
@@ -117,7 +121,8 @@ Utilize stage_elements to do element staging
 staged_element = uio.stage_elements(elements=elements,stage_type="stage_for_baseplate")
 
 print(staged_element)
-
+```
+```markdown
 >>> {'rows': [{'data': {'type': 'UncategorizedText', 'element_id': 'e78902d05b0cb1e4c38fc7a79db450d5', 'text': 'CNN\n        \xa0—'}, 'metadata': {'filetype': 'text/html', 'languages': ['eng'], 'page_number': 1, 'url': 'https://www.cnn.com/2023/01/30/sport/empire-state-building-green-philadelphia-eagles-spt-intl/index.html', 'emphasized_text_contents': ['CNN'], 'emphasized_text_tags': ['span']}}, ...
 ```
 This is a basic guide to get you started with the `Unstructured IO` module. For more advanced usage, refer to the specific method documentation and the [Unstructured IO Documentation](https://unstructured-io.github.io/unstructured/).

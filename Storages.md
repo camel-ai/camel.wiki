@@ -67,10 +67,12 @@ memory_storage.save([{'key1': 'value1'}, {'key2': 'value2'}])
 # Load records
 records = memory_storage.load()
 print(records)
->>> [{'key1': 'value1'}, {'key2': 'value2'}]
 
 # Clear all records
 memory_storage.clear()
+```
+```markdown
+>>> [{'key1': 'value1'}, {'key2': 'value2'}]
 ```
 
 ### 3.2 Using `JsonStorage`
@@ -88,10 +90,12 @@ json_storage.save([{'key1': 'value1'}, {'key2': 'value2'}])
 # Load records
 records = json_storage.load()
 print(records) 
->>>  [{'key1': 'value1'}, {'key2': 'value2'}]
 
 # Clear all records
 json_storage.clear()
+```
+```markdown
+>>>  [{'key1': 'value1'}, {'key2': 'value2'}]
 ```
 
 ### 3.3 Using `MilvusStorage`
@@ -123,10 +127,11 @@ query_results = milvus_storage.query(VectorDBQuery(query_vector=[0.1, 0.2, 0.1, 
 for result in query_results:
     print(result.record.payload, result.similarity)
 
->>> {'key2': 'value2'} 0.5669466853141785
-
 # Clear all vectors
 milvus_storage.clear()
+```
+```markdown
+>>> {'key2': 'value2'} 0.5669466853141785
 ```
 
 ### 3.4 Using `QdrantStorage`
@@ -152,8 +157,9 @@ query_results = qdrant_storage.query(VectorDBQuery(query_vector=[0.1, 0.2, 0.1, 
 for result in query_results:
     print(result.record.payload, result.similarity)
 
->>> {'key2': 'value2'} 0.5669467095138407
-
 # Clear all vectors
 qdrant_storage.clear()
+```
+```markdown
+>>> {'key2': 'value2'} 0.5669467095138407
 ```

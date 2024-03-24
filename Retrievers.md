@@ -72,7 +72,8 @@ query = "What is CAMEL"
 # Execute the query and retrieve results
 results = rm.query_and_compile_results(query, vector_storage)
 print(results)
-
+```
+```markdown
 >>>  {'similarity score': '0.8321616118446469', 'content path': 'local_data/camel paper.pdf', 'metadata': {'filetype': 'application/pdf', 'languages': ['eng'], 'last_modified': '2024-01-14T22:55:19', 'page_number': 45}, 'text': 'CAMEL Data and Code License The intended purpose and licensing of CAMEL is solely for research use. The source code is licensed under Apache 2.0. The datasets are licensed under CC BY NC 4.0, which permits only non-commercial usage. It is advised that any models trained using the dataset should not be utilized for anything other than research purposes.\n\n45'}
 ```
 
@@ -90,7 +91,8 @@ retrieved_info = rm.run_default_retrieval(
 )
 
 print(retrieved_info)
-
+```
+```markdown
 >>>  Original Query:
 >>>  {What is CAMEL-AI}
 >>>  Retrieved Context:
