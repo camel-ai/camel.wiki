@@ -29,27 +29,29 @@ The Storage Module is a comprehensive framework designed for handling various ty
 - Functionality: Includes methods for saving data in JSON format, loading, and clearing data.
 
 ### 2.2 VectorDB Storages
-
 `BaseVectorStorage`:
 
-- Purpose: An abstract base class designed for vector storage systems.
-
-- Functionality: Outlines methods for adding, deleting, querying, and clearing vector records. Also provides status information of the vector database.
-
-- Use Cases: Designed to be extended for specific vector storage implementations.
-
-`QdrantStorage`:
-
-- Description: A concrete implementation of `BaseVectorStorage`, tailored for interacting with Qdrant, a vector search engine.
+- Purpose: An abstract base class designed to be extended for specific vector storage implementations.
 
 - Features: Supports various operations like adding, deleting vectors, querying similar vectors, and maintaining the status of the vector database.
 
 - Functionality: Offers flexibility in specifying vector dimensions, collection names, distance metrics, and more.
 
+`MilvusStorage`:
+
+- Description: A concrete implementation of `BaseVectorStorage`, tailored for interacting with Milvus, a cloud-native vector search engine.
+
+Reference: `Milvus <https://milvus.io/docs/overview.md/>`_
+
+`QdrantStorage`:
+
+- Description: A concrete implementation of `BaseVectorStorage`, tailored for interacting with Qdrant, a vector search engine.
+
+Reference: `Qdrant <https://qdrant.tech/>`_
 
 ## 3. Get Started 🚀
 
-To get started with the storage module you've provided, you'll need to understand the basic usage of the key classes and their methods. The module includes an abstract base class `BaseKeyValueStorage` and its concrete implementations `InMemoryKeyValueStorage` and `JsonStorage`, as well as a vector storage system through `BaseVectorStorage` and its implementation `QdrantStorage`.
+To get started with the storage module you've provided, you'll need to understand the basic usage of the key classes and their methods. The module includes an abstract base class `BaseKeyValueStorage` and its concrete implementations `InMemoryKeyValueStorage` and `JsonStorage`, as well as a vector storage system through `BaseVectorStorage` and its implementation `MilvusStorage` or `QdrantStorage`.
 
 ### 3.1 Using `InMemoryKeyValueStorage`
 
@@ -92,7 +94,42 @@ print(records)
 json_storage.clear()
 ```
 
-### 3.3 Using `QdrantStorage`
+### 3.3 Using `MilvusStorage`
+
+```python
+from camel.storages import MilvusStorage, VectorDBQuery, VectorRecord
+
+# Create an instance of MilvusStorage with dimension = 4
+milvus_storage = MilvusStorage(
+    url_and_api_key=("Your Milvus URI","Your Milvus Token"),
+    vector_dim=4, 
+    collection_name="my_collection")
+
+# Add two vector records
+milvus_storage.add([VectorRecord(
+            vector=[-0.1, 0.1, -0.1, 0.1],
+            payload={'key1': 'value1'},
+        ),
+        VectorRecord(
+            vector=[-0.1, 0.1, 0.1, 0.1],
+            payload={'key2': 'value2'},
+        ),])
+
+# Load the remote collection
+milvus_storage.load()
+
+# Query similar vectors
+query_results = milvus_storage.query(VectorDBQuery(query_vector=[0.1, 0.2, 0.1, 0.1], top_k=1))
+for result in query_results:
+    print(result.record.payload, result.similarity)
+
+>>> {'key2': 'value2'} 0.5669466853141785
+
+# Clear all vectors
+milvus_storage.clear()
+```
+
+### 3.4 Using `QdrantStorage`
 
 ```python
 from camel.storages import QdrantStorage, VectorDBQuery, VectorRecord
@@ -120,4 +157,3 @@ for result in query_results:
 # Clear all vectors
 qdrant_storage.clear()
 ```
-
