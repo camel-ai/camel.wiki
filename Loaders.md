@@ -18,12 +18,12 @@ To get started with the `Base IO` module, you'll need to understand how to work 
 
 ```python
 from io import BytesIO
-from camel.functions.base_io_functions import read_file
+from camel.loaders import read_file
 
-# Read a docx file from disk
-with open("path/to/your/test.docx", "rb") as file:
+# Read a pdf file from disk
+with open("test.pdf", "rb") as file:
     file_content = BytesIO(file.read())
-    file_content.name = "test.docx"
+    file_content.name = "test.pdf"
 
 # Use the read_file function to create an object based on the file extension
 file_obj = read_file(file_content)
@@ -36,16 +36,14 @@ print(file_obj.docs[0]["page_content"])
 
 To get started with the `Unstructured IO` module, you first need to import the module and initialize an instance of it. Once initialized, you can utilize this module to handle a variety of functionalities such as parsing, cleaning, extracting data, and integrating with cloud services like AWS S3 and Azure. Here's a basic guide to help you begin:
 
-```python
-from camel.functions.unstructured_io_functions import UnstructuredModules
-
-# Create an instance of UnstructuredIO
-uio = UnstructuredModules()
-```
-
 Utilize parse_file_or_url to parse file
 ```python
-elements = uio.parse_file_or_url("Your File Path")
+from camel.loaders import UnstructuredIO
+
+# Create an instance of UnstructuredIO
+uio = UnstructuredIO()
+
+elements = uio.parse_file_or_url("test.pdf")
 content = ("\n\n".join([str(el) for el in elements]))
 print(content)
 ```
